@@ -1,0 +1,48 @@
+STUDENT PERFORMANCE DATASET EDA SUMMARY
+==================================================
+
+Dataset Shape: (100080, 12)
+
+Columns:
+- Age
+- Gender
+- Department
+- Year_of_Study
+- Attendance_Percentage
+- Hostel_Resident
+- Scholarship
+- State
+- Backlogs
+- Clubs
+- Placement_Status
+- Performance_Category
+
+
+Missing Values:
+Age                      0
+Gender                   0
+Department               0
+Year_of_Study            0
+Attendance_Percentage    0
+Hostel_Resident          0
+Scholarship              0
+State                    0
+Backlogs                 0
+Clubs                    0
+Placement_Status         0
+Performance_Category     0
+dtype: int64
+
+Duplicate Rows:
+0
+
+Statistical Summary:
+                 Age  Year_of_Study  Attendance_Percentage       Backlogs
+count  100080.000000  100080.000000          100080.000000  100080.000000
+mean       21.008913       2.497792              75.003365       2.496673
+std         2.579780       1.117751              14.428653       1.706531
+min        17.000000       1.000000              50.000000       0.000000
+25%        19.000000       1.000000              62.480000       1.000000
+50%        21.000000       2.000000              75.020000       2.000000
+75%        23.000000       3.000000              87.500000       4.000000
+max        25.000000       4.000000             100.000000       5.000000

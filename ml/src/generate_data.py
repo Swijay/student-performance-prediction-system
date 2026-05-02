@@ -1,0 +1,12 @@
+student_id
+attendance_percentage
+quiz_average
+assignment_score
+study_hours_per_week
+previous_grade
+lms_engagement_score
+gender
+internet_access
+parent_education
+extracurricular
+final_result
